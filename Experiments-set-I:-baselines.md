@@ -1,7 +1,7 @@
 Tensorboard: https://huggingface.co/bigscience/dechonk-logs-1/tensorboard
 
 
-__Run 0: continue training 6b3__ [`tensorboard/bloom-6b3-156Btokens-continue-warmup1000`]
+### __Run 0: continue training 6b3__ [`tensorboard/bloom-6b3-156Btokens-continue-warmup1000`]
 
 Using [bloom-6b3](https://huggingface.co/bigscience/bloom-6b3) at 156K steps
 Model version: https://huggingface.co/bigscience/bloom-6b3/commit/7e0ac14c5fcba85ad009953ab243eef4624f1503
@@ -21,7 +21,7 @@ deepspeed --num_gpus 8 ./run_clm.py --do_train --do_eval \
     --save_steps 100 --save_total_limit 1 --dataloader_num_workers 4 --deepspeed ds_config.json
 ```
 
-__Run 1: train 6b3 from scratch__ [`tensorboard/bloom-6b3-from-scratch-warmup1000`]
+### __Run 1: train 6b3 from scratch__ [`tensorboard/bloom-6b3-from-scratch-warmup1000`]
 
 __Why:__ to get an early checkpoint with which we can test Iz's proposal.
 __Model:__ same as above, but re-initialize weights using HF BLOOM initializer.
@@ -40,7 +40,7 @@ deepspeed --num_gpus 8 ./run_clm.py --do_train --do_eval \
     --save_steps 100 --save_total_limit 1 --dataloader_num_workers 4 --deepspeed ds_config.json
 ```
 
-__Run 2: train student-sized model from scratch__ [`tensorboard/bloom-smaller-from-scratch-0.5hid-lr2e-4`]
+### __Run 2: train student-sized model from scratch__ [`tensorboard/bloom-smaller-from-scratch-0.5hid-lr2e-4`]
 
 `model_config.json:`
 ```json
