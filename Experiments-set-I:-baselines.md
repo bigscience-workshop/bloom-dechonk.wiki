@@ -132,7 +132,7 @@ deepspeed --num_gpus 8 ./run_clm.py --do_train --do_eval \
 
 
 
-### __Run 5: take every k-th layer__ [`dechonk-6b3params-2b5tokens-7layers-everyk`]
+### __Run 5: take every k-th layer__ [`dechonk-6b3params-2b5tokens-7layers-mean`]
 
 ```bash
 export CONVERTED_MODEL_PATH=./model_downsampled
